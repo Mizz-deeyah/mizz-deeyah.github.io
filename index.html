@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>My Portfolio</title>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
         <style>
@@ -9,6 +10,7 @@
                 font-family: 'Poppins', sans-serif;
                 margin: 0px;
                 color:#333333;
+                scroll-behavior: smooth;
             }
 
             h1 {
@@ -67,6 +69,15 @@
                 border-radius: 5px;
             }
 
+            .project {
+                    transition: transform 0.2s ease, box-shadow 0.2s ease;
+            }
+            
+            .project:hover {
+                transform:translateY(-4px);
+                box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+
+            }
             .project h3 {
                 margin: 0 0 8px 0;
                 color: #2c3e50;
@@ -104,6 +115,29 @@
                 align-items: center;
                 gap: 20px;
             }
+
+            @media (max-width: 600px)  {
+                h1 {
+                    font-size:28px;
+            }
+
+            .profile-header {
+                flex-direction: column;
+                text-align: center;
+                    
+            }
+
+            .container {
+                padding: 20px;
+
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 14px;
+            }
+
+            }
             
         </style>
     </head>
@@ -129,13 +163,25 @@
             writing codes and also proferring solutions to organizations as a software engineering expert.
         </p>
         <h2 id="skills">My Skills</h2>
-        <ul>
-            <li>Python</li>
-            <li>Automation</li>
-            <li>HTML</li>
-            <li>CSS</li>
-        </ul>
-        <h2 id="projects">My Projects</h2>
+        
+        <p style="margin: 5px 0 4px">Python</p>
+        <div style="background:#e0e0e0; border-radius:10px; height:14px;">
+           <div style="background:#e74c3c; width:55%; height:14px; border-radius:10px;"></div>
+        </div>
+        <p style="margin: 14px 0 4px">HTML</p>
+        <div style="background:#e0e0e0; border-radius:10px; height:14px;">
+          <div style="background:#e74c3c; width:70%; height:14px; border-radius:10px;"></div>
+        </div>
+        <p style="margin: 14px 0 4px">CSS</p>
+        <div style="background:#e0e0e0; border-radius:10px; height:14px;">
+            <div style="background:#e74c3c;width:65%; height:14px; border-radius:10px;"></div>
+        </div>
+
+        <p style="margin: 14px 0 4px">Automation</p>
+        <div style="background:#e0e0e0; border-radius:10px; height:14px;">
+            <div style="background:#e74c3c; width:40%; height:14px; border-radius:10px;"></div>
+        </div>
+        <h2 id="project">My Projects</h2>
         <div class="project">
             <h3>Portfolio Website</h3>
             <p>A personal portfolio built with HTML and CSS.</p>
@@ -147,6 +193,10 @@
         <h2 id="contact">Contact Me</h2>
         <p>You can reach me via email:</p>
         <a href="mailto:halimadanjuma142@gmail.com">halimadanjuma142@gmail.com</a>
+
+        <p>You can find my work on GitHub:</p>
+        <a href="https://github.com/Mizz-deeyah" target="_blank">github.com/Mizz-deeyah</a>
+
         <p>You can reach me via my number:</p>
         <a href="tel:07036188523">07036188523</a>
         </div>
