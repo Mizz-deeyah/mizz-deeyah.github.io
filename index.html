@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>My Portfolio</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
         <style>
             body {
                 background-color: #f4f4f4;
@@ -14,28 +16,24 @@
             }
 
             h1 {
-                color: #2c3e50;
+                color: #0f2f44;
                 font-size: 50px;
-                border-bottom: 3px solid #2c3e50;
+                border-bottom: 3px solid #e8a33d;
                 padding-bottom: 10px;
-
             }
             h2 {
-                color: #e74c3c;
+                color: #a5680f;
                 margin-top: 30px;
             }
 
             a {
-                color: #e74c3c;
+                color: #a5680f;
                 text-decoration: none;
-
-
             }
 
             a:hover {
                text-decoration: none;
             }
-
 
             .container {
                 background-color:white ;
@@ -46,7 +44,7 @@
             }
 
             nav{
-                background-color: #2c3e50;
+                background-color: #0f2f44;
                 padding: 15px 40px;
                 text-align: center;
             }
@@ -58,29 +56,25 @@
             }
 
             nav a:hover {
-                color:#e74c3c
+                color:#e8a33d
             }
 
             .project {
                 background-color: #f4f4f4;
-                border-left:  4px solid #e74c3c;
+                border-left:  4px solid #e8a33d;
                 padding: 15px 20px;
                 margin-top: 15px;
                 border-radius: 5px;
+                transition: transform 0.2s ease, box-shadow 0.2s ease;
             }
 
-            .project {
-                    transition: transform 0.2s ease, box-shadow 0.2s ease;
-            }
-            
             .project:hover {
                 transform:translateY(-4px);
                 box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
-
             }
             .project h3 {
                 margin: 0 0 8px 0;
-                color: #2c3e50;
+                color: #0f2f44;
             }
 
             .project p {
@@ -89,7 +83,7 @@
             }
 
             footer {
-                background-color: #2c3e50;
+                background-color: #0f2f44;
                 color: white;
                 text-align: center;
                 padding: 20px;
@@ -100,14 +94,51 @@
                 width: 120px;
                 height: 120px;
                 border-radius: 50%;
-                background-color: #2c3e50;
-                border: 4px solid #e74c3c;
+                background-color: #0f2f44;
+                border: 4px solid #e8a33d;
                 display: flex;
                 align-items: center;
                 justify-content: center;
                 font-size: 36px;
                 font-weight: 700;
                 color: white;
+                overflow: hidden;
+            }
+
+            .avatar-circle img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 50%;
+            }
+
+            .social-icons {
+                margin-top: 8px;
+            }
+
+            .social-icons a {
+                color: #0f2f44;
+                font-size: 22px;
+                margin-right: 14px;
+            }
+
+            .social-icons a:hover {
+                color: #e8a33d;
+            }
+
+            .resume-button {
+                display: inline-block;
+                margin-top: 14px;
+                background-color: #e8a33d;
+                color: white !important;
+                padding: 10px 22px;
+                border-radius: 20px;
+                font-weight: 600;
+                font-size: 14px;
+            }
+
+            .resume-button:hover {
+                background-color: #a5680f;
             }
 
             .profile-header {
@@ -117,28 +148,11 @@
             }
 
             @media (max-width: 600px)  {
-                h1 {
-                    font-size:28px;
+                h1 { font-size:28px; }
+                .profile-header { flex-direction: column; text-align: center; }
+                .container { padding: 20px; }
+                nav a { margin: 0 8px; font-size: 14px; }
             }
-
-            .profile-header {
-                flex-direction: column;
-                text-align: center;
-                    
-            }
-
-            .container {
-                padding: 20px;
-
-            }
-
-            nav a {
-                margin: 0 8px;
-                font-size: 14px;
-            }
-
-            }
-            
         </style>
     </head>
 
@@ -151,44 +165,63 @@
         </nav>
         <div class="container">
             <div class="profile-header">
-            <div class="avatar-circle">
-                 HSD
+                <div class="avatar-circle">
+                    <img src="assets/profile.jpeg" alt="Halima Sadiya Danjuma">
+                </div>
+                <div>
+                    <h1>Hello my name is Halima Sadiya Danjuma</h1>
+                    <div class="social-icons">
+                        <a href="https://github.com/Mizz-deeyah" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/halima-sadiya-danjuma-695a8a274" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="assets/Halima_Danjuma_Resume.pdf" download class="resume-button">Download Resume</a>
+                </div>
             </div>
-        <h1>Hello my name is Halima Sadiya Danjuma</h1>
-        </div>
         <h2>I am a Software Developer</h2>
-        <p>I am currently learning python and web development. 
-            I am on day 52 of the 100 days of code by Angela Yu.
-            I cant wait to start building apps, 
-            writing codes and also proferring solutions to organizations as a software engineering expert.
+        <p>I completed Angela Yu's 100 Days of Code — Python and web development bootcamp.
+            Along the way I built full-stack Flask applications, including dashboards,
+            monitoring systems, and e-commerce sites. I'm ready to bring that experience
+            to real projects and organizations as a software developer.
         </p>
         <h2 id="skills">My Skills</h2>
-        
+
         <p style="margin: 5px 0 4px">Python</p>
         <div style="background:#e0e0e0; border-radius:10px; height:14px;">
-           <div style="background:#e74c3c; width:55%; height:14px; border-radius:10px;"></div>
-        </div>
+            <div style="background:#e8a33d; width:55%; height:14px; border-radius:10px;"></div>
+        </div>start index.html
         <p style="margin: 14px 0 4px">HTML</p>
         <div style="background:#e0e0e0; border-radius:10px; height:14px;">
-          <div style="background:#e74c3c; width:70%; height:14px; border-radius:10px;"></div>
+          <div style="background:#e8a33d; width:70%; height:14px; border-radius:10px;"></div>
         </div>
         <p style="margin: 14px 0 4px">CSS</p>
         <div style="background:#e0e0e0; border-radius:10px; height:14px;">
-            <div style="background:#e74c3c;width:65%; height:14px; border-radius:10px;"></div>
+            <div style="background:#e8a33d;width:65%; height:14px; border-radius:10px;"></div>
         </div>
 
         <p style="margin: 14px 0 4px">Automation</p>
         <div style="background:#e0e0e0; border-radius:10px; height:14px;">
-            <div style="background:#e74c3c; width:40%; height:14px; border-radius:10px;"></div>
+            <div style="background:#e8a33d; width:40%; height:14px; border-radius:10px;"></div>
         </div>
         <h2 id="project">My Projects</h2>
         <div class="project">
-            <h3>Portfolio Website</h3>
-            <p>A personal portfolio built with HTML and CSS.</p>
+            <h3>Oil Spill Response Simulator</h3>
+            <p>Full-stack Flask capstone with SQLAlchemy, Flask-Login, role-based access for admins and officers, and protected routes.</p>
+            <a href="https://github.com/Mizz-deeyah/Oil-Spill-Response-Simulator-Project" target="_blank">View on GitHub →</a>
         </div>
         <div class="project">
-            <h3>Python Exercises</h3>
-            <p>Python scripts from my 100 Days of Code Journey</p>
+            <h3>SpillSense</h3>
+            <p>Pipeline monitoring app tracking pressure, temperature, and risk scoring, with an alerts dashboard for high-risk readings.</p>
+            <a href="https://github.com/Mizz-deeyah/Spillspense" target="_blank">View on GitHub →</a>
+        </div>
+        <div class="project">
+            <h3>Green Acres Farm Platform</h3>
+            <p>Flask storefront and owner dashboard for a farm business — inventory tracking, QR-code harvest/sales logging, Paystack checkout, and live sensor-based farm conditions.</p>
+            <a href="https://github.com/Mizz-deeyah/Green-Acres-Farm" target="_blank">View on GitHub →</a>
+        </div>
+        <div class="project">
+            <h3>Peng Collections</h3>
+            <p>Boutique e-commerce site for a gift and accessories business, with an owner login, product management dashboard, and customer inquiry handling.</p>
+            <a href="https://github.com/Mizz-deeyah/PENG---COLLECTIONS" target="_blank">View on GitHub →</a>
         </div>
         <h2 id="contact">Contact Me</h2>
         <p>You can reach me via email:</p>
@@ -201,8 +234,6 @@
         <a href="tel:07036188523">07036188523</a>
         </div>
         <footer>
-            <p>&copy; 2025 Halima Sadiya Danjuma. All rights reserved.</p>
+            <p>© 2026 Halima Sadiya Danjuma. All rights reserved.</p>
         </footer>
-    </body>
-  
-</html>
+</body></html>
